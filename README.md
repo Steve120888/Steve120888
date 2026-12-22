@@ -33,6 +33,18 @@
 
 ## 作品
 
+### 我的碩士不可能這麼順利
+
+從大四一路玩到口試的網頁文字選擇遊戲，5～10 分鐘玩完，拿到一張「你是哪一型研究生」的人格卡。
+
+**[立即遊玩](https://steve120888.github.io/master-not-smooth/)**｜[設計說明與改版紀錄](https://github.com/Steve120888/master-not-smooth)
+
+- **我負責：** 題材、需求、劇情方向與所有取捨決策；程式與部署使用 Claude、Antigravity 協作完成
+- **怎麼迭代：** 依試玩回饋與匿名使用統計，從 v0.1 改到 v4.10
+- **技術：** HTML、CSS、JavaScript（單一檔案、無後端）、GitHub Pages、GoatCounter
+
+### 大學課程專案
+
 | 專案 | 說明 | 技術 |
 |---|---|---|
 | [2022 NBA 先發球員資料庫](https://github.com/Steve120888/2022-nba-Starting-players-of-each-team-database) | 從 ERD 設計到 8 個分析查詢的關聯式資料庫（團隊專案） | SQL Server |
