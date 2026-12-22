@@ -37,7 +37,7 @@
 
 從大四一路玩到口試的網頁文字選擇遊戲，5～10 分鐘玩完，拿到一張「你是哪一型研究生」的人格卡。
 
-**[立即遊玩](https://steve120888.github.io/master-not-smooth/)**｜[設計說明與改版紀錄](https://github.com/Steve120888/master-not-smooth)
+**[立即遊玩](https://steve120888.github.io/master-not-smooth/)** ｜ [設計說明與改版紀錄](https://github.com/Steve120888/master-not-smooth)
 
 - **我負責：** 題材、需求、劇情方向與所有取捨決策；程式與部署使用 Claude、Antigravity 協作完成
 - **怎麼迭代：** 依試玩回饋與匿名使用統計，從 v0.1 改到 v4.10
